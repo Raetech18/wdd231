@@ -1,5 +1,3 @@
-/* Discover page: named grid areas for small, medium and large screens */
-
 .visit-message {
     display: flex;
     justify-content: space-between;
@@ -24,10 +22,21 @@
     cursor: pointer;
 }
 
+/* SMALL: 320px to 640px, one card per row */
 .discover-grid {
     display: grid;
     gap: 1rem;
     padding: 1rem;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
 }
 
 .card {
@@ -91,20 +100,6 @@
 .card6 { grid-area: card6; }
 .card7 { grid-area: card7; }
 .card8 { grid-area: card8; }
-
-/* SMALL: 320px to 640px, one card per row */
-.discover-grid {
-    grid-template-columns: 1fr;
-    grid-template-areas:
-        "card1"
-        "card2"
-        "card3"
-        "card4"
-        "card5"
-        "card6"
-        "card7"
-        "card8";
-}
 
 /* MEDIUM: 641px to 1024px, two columns with some wide cards */
 @media (min-width: 641px) {
