@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lagos Chamber of Commerce | Discover</title>
+  <meta name="description" content="Discover places of interest in Lagos: culture, art, beaches and nature for visitors and prospective chamber members.">
+  <meta name="author" content="Racheal Pelumi Nwachukwu">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Discover Lagos | Lagos Chamber of Commerce">
+  <meta property="og:description" content="Explore eight places of interest in Lagos for visitors and prospective chamber members.">
+  <meta property="og:image" content="https://raetech18.github.io/wdd231/chamber/images/og-image.png">
+  <meta property="og:url" content="https://raetech18.github.io/wdd231/chamber/discover.html">
+
+  <link rel="icon" href="images/favicon.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css" media="(min-width: 700px)">
+  <link rel="stylesheet" href="styles/discover.css">
+
+  <script src="scripts/discover.js" type="module"></script>
+  <script src="scripts/shared.js" type="module"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="" width="48" height="48">
+      <span>Lagos <small>Chamber of Commerce</small></span>
+    </a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle menu">
+      <span class="bars" aria-hidden="true"></span>
+    </button>
+    <nav id="primary-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="discover.html" aria-current="page">Discover</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="discover">
+    <h1>Discover Lagos</h1>
+
+    <section id="visit-message" class="visit-message" aria-live="polite">
+      <p id="visit-text"></p>
+      <button id="close-message" type="button" aria-label="Close message">&times;</button>
+    </section>
+
+    <section id="discover-grid" class="discover-grid" aria-label="Places of interest in Lagos">
+      <!-- 8 cards are built by scripts/discover.js -->
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-contact">
+      <h2>Lagos Chamber of Commerce</h2>
+      <address>
+        100 Broad Street, Lagos Island<br>
+        Lagos, Nigeria<br>
+        <a href="tel:+2348059807391">+234 8 0598 07391</a><br>
+        <a href="mailto:info@lagoschamberofcommerce.com">info@lagoschamberofcommerce.com</a>
+      </address>
+    </div>
+    <div class="footer-social">
+      <h2>Follow Us</h2>
+      <ul>
+        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://x.com/" target="_blank" rel="noopener">X</a></li>
+      </ul>
+    </div>
+    <div class="footer-credits">
+      <p>&copy; <span id="currentyear"></span> Lagos Chamber of Commerce</p>
+      <p>Racheal Pelumi Nwachukwu</p>
+      <p>WDD 231</p>
+      <p>Last Modified: <span id="lastModified"></span></p>
+    </div>
+  </footer>
+</body>
+</html>
