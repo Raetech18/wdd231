@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scam Library | SafeNaija</title>
+  <meta name="description" content="Browse 15 types of online financial fraud in Nigeria with warning signs, prevention tips and a personal watchlist.">
+  <meta name="author" content="Racheal Pelumi Nwachukwu">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Scam Library | SafeNaija">
+  <meta property="og:description" content="Browse 15 types of online financial fraud in Nigeria with warning signs, prevention tips and a personal watchlist.">
+  <meta property="og:image" content="https://raetech18.github.io/wdd231/final/images/og-image.png">
+  <meta property="og:url" content="https://raetech18.github.io/wdd231/final/library.html">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/shared.js" type="module"></script>
+  <script src="scripts/library.js" type="module"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">SafeNaija</a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle menu">&#9776;</button>
+    <nav id="primary-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="library.html" aria-current="page">Scam Library</a></li>
+        <li><a href="report.html">Report</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Scam Library</h1>
+    <p>Learn how each scam works, then save the ones you want to remember to your watchlist.</p>
+
+    <div class="filters">
+      <div>
+        <label for="channel-filter">Filter by channel</label>
+        <select id="channel-filter"><option value="all">All channels</option></select>
+      </div>
+      <div class="consent">
+        <input id="saved-only" type="checkbox">
+        <label for="saved-only">Show my watchlist only</label>
+      </div>
+    </div>
+
+    <p id="result-count" aria-live="polite"></p>
+    <div id="scam-grid" class="cards"><p>Loading scams&hellip;</p></div>
+
+    <dialog id="scam-dialog" aria-labelledby="dialog-title">
+      <h2 id="dialog-title"></h2>
+      <div id="dialog-body"></div>
+      <button id="close-dialog" class="button" type="button">Close</button>
+    </dialog>
+  </main>
+  <footer>
+    <p>&copy; <span id="currentyear"></span> SafeNaija</p>
+    <p>Racheal Pelumi Nwachukwu | WDD 231</p>
+    <p><a href="attributions.html">Attributions</a> | <a href="PASTE-VIDEO-LINK-HERE">Video demonstration</a></p>
+  </footer>
+</body>
+</html>

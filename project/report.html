@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report a Scam | SafeNaija</title>
+  <meta name="description" content="Use the SafeNaija form to describe a suspected online financial scam and review what you submitted.">
+  <meta name="author" content="Racheal Pelumi Nwachukwu">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Report a Scam | SafeNaija">
+  <meta property="og:description" content="Use the SafeNaija form to describe a suspected online financial scam and review what you submitted.">
+  <meta property="og:image" content="https://raetech18.github.io/wdd231/final/images/og-image.png">
+  <meta property="og:url" content="https://raetech18.github.io/wdd231/final/report.html">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/shared.js" type="module"></script>
+
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">SafeNaija</a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle menu">&#9776;</button>
+    <nav id="primary-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="library.html">Scam Library</a></li>
+        <li><a href="report.html" aria-current="page">Report</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Report a scam</h1>
+    <p>Tell us what happened. This course project shows your answers on the next page but does not send them to the authorities. If you lost money, contact your bank immediately.</p>
+
+    <form action="confirmation.html" method="get">
+      <label for="fullname">Full name</label>
+      <input id="fullname" name="fullname" type="text" autocomplete="name" required>
+
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="scamtype">Type of scam</label>
+      <select id="scamtype" name="scamtype" required>
+        <option value="">Choose one</option>
+        <option>Phishing</option>
+        <option>Fake bank alert</option>
+        <option>Fake credit alert</option>
+        <option>Investment or crypto scam</option>
+        <option>Loan scam</option>
+        <option>Impersonation</option>
+        <option>SIM swap or OTP theft</option>
+        <option>Job or giveaway scam</option>
+        <option>Marketplace scam</option>
+        <option>Other</option>
+      </select>
+
+      <label for="dateseen">Date it happened</label>
+      <input id="dateseen" name="dateseen" type="date" required>
+
+      <label for="amountlost">Amount lost in naira (optional)</label>
+      <input id="amountlost" name="amountlost" type="number" min="0" step="1" inputmode="numeric">
+
+      <label for="description">What happened?</label>
+      <textarea id="description" name="description" rows="6" minlength="20" required aria-describedby="desc-hint"></textarea>
+      <p id="desc-hint" class="hint">Say how you were contacted and what they asked for. Do not include your PIN, OTP or BVN.</p>
+
+      <div class="consent">
+        <input id="consent" name="consent" type="checkbox" required>
+        <label for="consent">I confirm that the information is true.</label>
+      </div>
+
+      <button class="button" type="submit">Submit report</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; <span id="currentyear"></span> SafeNaija</p>
+    <p>Racheal Pelumi Nwachukwu | WDD 231</p>
+    <p><a href="attributions.html">Attributions</a> | <a href="PASTE-VIDEO-LINK-HERE">Video demonstration</a></p>
+  </footer>
+</body>
+</html>
