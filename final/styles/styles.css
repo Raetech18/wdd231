@@ -1,0 +1,279 @@
+:root {
+    --navy: #10324a;
+    --teal: #0b6b61;
+    --amber: #9a4a00;
+    --mist: #f5f7fa;
+    --ink: #1f2933;
+    --white: #ffffff;
+    --line: #d5dbe1;
+    --shade: #10324a99;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+    line-height: 1.6;
+    background: var(--mist);
+    color: var(--ink);
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Poppins", sans-serif;
+    line-height: 1.2;
+    color: var(--navy);
+}
+
+a {
+    color: var(--teal);
+}
+
+:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 2px;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1rem;
+    background: var(--navy);
+}
+
+.brand {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.5rem;
+    color: var(--mist);
+    text-decoration: none;
+}
+
+#menu-button {
+    padding: 0.2rem 0.6rem;
+    font-size: 1.5rem;
+    color: var(--mist);
+    background: none;
+    border: 1px solid var(--mist);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+nav {
+    display: none;
+    width: 100%;
+}
+
+nav.open {
+    display: block;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 0.6rem 0;
+    color: var(--mist);
+    text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+    font-weight: 600;
+    border-bottom: 3px solid var(--mist);
+}
+
+main {
+    max-width: 70rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.hero {
+    padding: 2rem 1rem;
+    color: var(--white);
+    background: var(--teal);
+    border-radius: 8px;
+}
+
+.hero h1 {
+    color: var(--white);
+}
+
+.button {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    font: inherit;
+    font-weight: 600;
+    color: var(--white);
+    text-decoration: none;
+    background: var(--navy);
+    border: 2px solid var(--navy);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.secondary {
+    color: var(--teal);
+    background: var(--white);
+    border-color: var(--teal);
+}
+
+.alert {
+    margin: 0.75rem 0;
+    padding: 0.75rem 1rem;
+    background: var(--white);
+    border-left: 6px solid var(--amber);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.card {
+    padding: 1rem;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.risk {
+    font-weight: 600;
+    color: var(--amber);
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: end;
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.6rem;
+    font: inherit;
+    border: 1px solid var(--ink);
+    border-radius: 4px;
+}
+
+.consent {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.consent input {
+    width: auto;
+}
+
+.consent label {
+    margin-top: 0;
+}
+
+.hint {
+    margin-top: 0.25rem;
+    font-size: 0.9rem;
+}
+
+form {
+    max-width: 36rem;
+}
+
+form .button {
+    margin-top: 1.25rem;
+}
+
+dt {
+    font-weight: 600;
+}
+
+dd {
+    margin: 0 0 0.75rem;
+}
+
+dialog {
+    width: 90%;
+    max-width: 36rem;
+    padding: 1.25rem;
+    border: 0;
+    border-radius: 8px;
+}
+
+dialog::backdrop {
+    background: var(--shade);
+}
+
+footer {
+    padding: 1rem;
+    text-align: center;
+    color: var(--mist);
+    background: var(--navy);
+}
+
+footer p {
+    margin: 0.25rem 0;
+}
+
+footer a {
+    color: var(--mist);
+}
+
+@media (min-width: 700px) {
+    header {
+        flex-wrap: nowrap;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    nav {
+        display: block;
+        width: auto;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 1.5rem;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1000px) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
