@@ -1,0 +1,126 @@
+
+
+/* Homepage sections */
+main > section {
+    margin: 2rem 0;
+}
+
+main > section h2 {
+    margin-bottom: 1rem;
+}
+
+/* Hero section */
+.hero {
+    margin: 1rem 0 2.5rem;
+    padding: 3rem 2rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(16, 50, 74, 0.12);
+}
+
+.hero h1 {
+    max-width: 45rem;
+    margin: 0 auto 1rem;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+.hero p {
+    max-width: 42rem;
+    margin: 0 auto 1.5rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.hero .button {
+    margin: 0.4rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero .button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
+}
+
+/* Safety alerts */
+.alert {
+    border-radius: 0 6px 6px 0;
+    box-shadow: 0 2px 6px rgba(16, 50, 74, 0.06);
+    line-height: 1.7;
+}
+
+.alert strong {
+    color: var(--navy);
+}
+
+/* Common digital threats */
+.cards {
+    align-items: stretch;
+}
+
+.card {
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 14px rgba(16, 50, 74, 0.12);
+}
+
+.card h3 {
+    margin-bottom: 0.75rem;
+    font-size: 1.15rem;
+}
+
+.card p {
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+/* Protection tips */
+main > section ol {
+    padding: 1rem 1rem 1rem 2.5rem;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+main > section ol li {
+    margin-bottom: 0.75rem;
+    padding-left: 0.4rem;
+}
+
+main > section ol li:last-child {
+    margin-bottom: 0;
+}
+
+/* Tablet and desktop layout */
+@media (min-width: 700px) {
+    .hero {
+        padding: 4rem 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+    main > section {
+        margin: 2.5rem 0;
+    }
+
+    main > section ol {
+        padding: 1.5rem 1.5rem 1.5rem 3rem;
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .hero .button,
+    .card {
+        transition: none;
+    }
+
+    .hero .button:hover,
+    .card:hover {
+        transform: none;
+    }
+}
