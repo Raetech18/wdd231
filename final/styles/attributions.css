@@ -1,0 +1,40 @@
+
+/* SafeNaija Attributions Page */
+
+main > section {
+    margin: 2rem 0;
+    padding: 1.25rem;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+main > section h2 {
+    margin-top: 0;
+}
+
+main > section p {
+    line-height: 1.8;
+}
+
+main > section ul {
+    padding-left: 1.5rem;
+}
+
+main > section li {
+    margin-bottom: 0.75rem;
+}
+
+main > section a {
+    font-weight: 600;
+}
+
+main > section a:hover {
+    text-decoration-thickness: 2px;
+}
+
+@media (min-width: 700px) {
+    main > section {
+        padding: 1.75rem;
+    }
+}

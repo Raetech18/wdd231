@@ -1,18 +1,117 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Attributions | SafeNaija</title>
-  <meta name="description" content="Sources and credits for the SafeNaija website.">
+  <meta name="description" content="Explore the image, icon, design and information sources used to create the SafeNaija digital financial safety website.">
   <meta name="author" content="Racheal Pelumi Nwachukwu">
-  <link rel="icon" href="images/logo.png" type="image/png+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Attributions | SafeNaija">
+  <meta property="og:description" content="Explore the sources and credits behind SafeNaija's financial safety and scam awareness resources.">
+  <meta property="og:image" content="https://raetech18.github.io/wdd231/final/images/og-image.png">
+  <meta property="og:url" content="https://raetech18.github.io/wdd231/final/attributions.html">
+
+  <link rel="icon" href="images/logo.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="stylesheet" href="styles/attributions.css">
+
+  <script src="scripts/shared.js" type="module"></script>
 </head>
+
 <body>
-  <h1>Attributions</h1>
-  <ul>
-    <li>Fonts: Poppins and Open Sans from Google Fonts, used under the SIL Open Font License.</li>
-  </ul>
-  <p><a href="index.html">Back to SafeNaija</a></p>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="" width="40" height="40">
+      <span>Safe<span class="accent">Naija</span></span>
+    </a>
+
+    <button id="menu-button" type="button"
+      aria-expanded="false"
+      aria-controls="primary-nav"
+      aria-label="Toggle menu">&#9776;</button>
+
+    <nav id="primary-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="library.html">Scam Library</a></li>
+        <li><a href="report.html">Report</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Attributions</h1>
+
+    <section>
+      <h2>About these credits</h2>
+      <p>
+        This page acknowledges the external resources used in developing
+        SafeNaija, including images, fonts, icons and information sources.
+      </p>
+    </section>
+
+    <section>
+      <h2>Fonts</h2>
+      <ul>
+        <li>
+          <a href="https://fonts.google.com/specimen/Open+Sans">
+            Open Sans
+          </a> – Google Fonts.
+        </li>
+        <li>
+          <a href="https://fonts.google.com/specimen/Poppins">
+            Poppins
+          </a> – Google Fonts.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Images and graphics</h2>
+      <p>
+        The SafeNaija logo and website graphics were created for this project.
+      </p>
+    </section>
+
+    <section>
+      <h2>Information sources</h2>
+      <p>
+        Information presented on SafeNaija is intended for educational
+        awareness and should be checked against official financial
+        institution and regulatory guidance.
+      </p>
+      <ul>
+        <li>
+          <a href="https://www.cbn.gov.ng/">
+            Central Bank of Nigeria
+          </a>
+        </li>
+        <li>
+          <a href="https://www.efcc.gov.ng/">
+            Economic and Financial Crimes Commission
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> SafeNaija</p>
+    <p>Racheal Pelumi Nwachukwu | WDD 231</p>
+    <p>
+      <a href="attributions.html" aria-current="page">Attributions</a> |
+      <a href="https://www.loom.com/share/9009e85faf514a7da42a425c6a3b647c">
+        Video demonstration
+      </a>
+    </p>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,33 @@
+/* SafeNaija Report Page Styles */
+
+main > section {
+    max-width: 45rem;
+    margin: 2rem auto;
+}
+
+main > section h2 {
+    margin-bottom: 1rem;
+}
+
+main > section p {
+    line-height: 1.7;
+}
+
+form {
+    max-width: 45rem;
+    margin: 2rem auto;
+}
+
+form button {
+    margin-top: 1rem;
+}
+
+@media (min-width: 700px) {
+    main > section {
+        margin: 2.5rem auto;
+    }
+
+    form {
+        padding: 1.5rem;
+    }
+}
