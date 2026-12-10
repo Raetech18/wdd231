@@ -73,7 +73,7 @@ function fillFilter() {
 
 async function loadScams() {
     try {
-        const response = await fetch("data/scams.json");
+        const response = await fetch("scripts/scams.json");
         if (!response.ok) {
             throw new Error(`Request failed with status ${response.status}`);
         }
